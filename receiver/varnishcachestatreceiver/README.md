@@ -29,7 +29,7 @@ By default, no settings are required.
 | Field               | Default | Description                                                                                        |
 |---------------------|---------|----------------------------------------------------------------------------------------------------|
 | `working_directory` | `""`    | The working directory of the Varnish instance. This maps to the `-n` parameter for `varnishd`.     |
-| `include_tags`      | []      | A list of globs for excluding fields. See *varnishstat(1)* for more details on the `-I` parameter. |
+| `include_tags`      | []      | A list of globs for including fields. See *varnishstat(1)* for more details on the `-I` parameter. |
 | `exclude_tags`      | []      | A list of globs for excluding fields. See *varnishstat(1)* for more details on the `-X` parameter. |
 
 The full schema can be found in [config.schema.yaml](./config.schema.yaml).
